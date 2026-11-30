@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "A chance encounter with Kardec opens questions about consciousness and the afterlife. The modern editor invites thoughtful listening without treating testimony or perceived parallels as scientific proof.",
+      "themes": [
+        "uncertainty",
+        "attention"
+      ],
+      "keywords": [
+        "Preface",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "translators-preface": {
+      "contentId": "translators-preface",
+      "summary": "The later translators explain gender-neutral language, fidelity to Kardec, and their approach to revising an English edition. This is Kimble/Saiz-era prefatory material, not a nineteenth-century Blackwell translation.",
+      "themes": [
+        "attention",
+        "humility"
+      ],
+      "keywords": [
+        "Translators’ Preface to the Third Edition",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "blackwell-preface": {
+      "contentId": "blackwell-preface",
+      "summary": "A biography recounts Kardec’s teaching career, investigations, and the formation of Spiritism. This manuscript preserves a later modern-English revision of Blackwell’s historical preface.",
+      "themes": [
+        "spiritual-growth",
+        "community"
+      ],
+      "keywords": [
+        "Anna Blackwell’s Preface to Her Version",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 15
+    },
+    "revised-edition-preface": {
+      "contentId": "revised-edition-preface",
+      "summary": "Kardec explains reorganizing and expanding the work while retaining its principles. A separate volume is proposed for the practical study of mediums and manifestations.",
+      "themes": [
+        "attention",
+        "spiritual-growth"
+      ],
+      "keywords": [
+        "Preface to the Revised Edition",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 2
+    },
+    "introduction-001": {
+      "contentId": "introduction-001",
+      "summary": "The introduction distinguishes Spiritism from broader spiritual language to clarify the book’s subject.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction I",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 2
+    },
+    "introduction-002": {
+      "contentId": "introduction-002",
+      "summary": "Different meanings of soul are examined before the discussion adopts its own working terms.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction II",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 4
+    },
+    "introduction-003": {
+      "contentId": "introduction-003",
+      "summary": "The narrative traces early physical phenomena and the questions they prompted about unseen causes.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction III",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 4
+    },
+    "introduction-004": {
+      "contentId": "introduction-004",
+      "summary": "Apparent intelligence in physical manifestations leads the author toward questions of intention and agency.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction IV",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-005": {
+      "contentId": "introduction-005",
+      "summary": "Writing mediums and changing methods of communication are described within the history of Spiritism.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction V",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-006": {
+      "contentId": "introduction-006",
+      "summary": "A summary introduces the doctrine’s accounts of spirits, incarnation, moral progress, and life beyond death.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction VI",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 6
+    },
+    "introduction-007": {
+      "contentId": "introduction-007",
+      "summary": "The discussion considers scientific authority and the limits of applying one field’s methods to another.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction VII",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 4
+    },
+    "introduction-008": {
+      "contentId": "introduction-008",
+      "summary": "Patient, sustained study is contrasted with quick conclusions and casual curiosity.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction VIII",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-009": {
+      "contentId": "introduction-009",
+      "summary": "The argument turns from physical movement to the claimed intelligence behind it, considering competing explanations.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction IX",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-010": {
+      "contentId": "introduction-010",
+      "summary": "Objections about message quality invite distinctions between the supposed knowledge and character of different spirits.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction X",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-011": {
+      "contentId": "introduction-011",
+      "summary": "The discussion challenges the impression that communications concern only famous historical figures.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction XI",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 2
+    },
+    "introduction-012": {
+      "contentId": "introduction-012",
+      "summary": "Claims of a spirit’s identity are subjected to questions of evidence, character, and possible impersonation.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction XII",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-013": {
+      "contentId": "introduction-013",
+      "summary": "Contradictory communications are considered through the doctrine’s account of differing spiritual maturity.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction XIII",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-014": {
+      "contentId": "introduction-014",
+      "summary": "Spelling and expression in messages become questions about mediumship, education, and the value of the underlying ideas.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction XIV",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 2
+    },
+    "introduction-015": {
+      "contentId": "introduction-015",
+      "summary": "The historical argument responds to concerns about mental disturbance and excessive study; its claims are not modern clinical guidance.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction XV",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 3
+    },
+    "introduction-016": {
+      "contentId": "introduction-016",
+      "summary": "Alternative explanations based on a medium’s mind or collective thought are examined against the Spiritist account.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction XVI",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 4
+    },
+    "introduction-017": {
+      "contentId": "introduction-017",
+      "summary": "The introduction closes by contrasting confident dismissal with patient inquiry and moral discernment.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Introduction XVII",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 4
+    },
+    "introduction-018": {
+      "contentId": "introduction-018",
+      "summary": "Prolegomena presents the work’s claimed spiritual commission and calls for sincere, persevering attention to its teachings.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Prolegomena",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 5
+    },
+    "part-01-001": {
+      "contentId": "part-01-001",
+      "summary": "The questions consider God, infinity, divine attributes, and pantheism within Kardec’s philosophical framework.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER I — GOD",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 5
+    },
+    "part-01-002": {
+      "contentId": "part-01-002",
+      "summary": "Spirit, matter, and universal space are explored through questions about what human knowledge can and cannot grasp.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER II — The General Elements of the Universe",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 6
+    },
+    "part-01-003": {
+      "contentId": "part-01-003",
+      "summary": "Creation, living beings, human origins, and other worlds are considered alongside interpretations of the biblical account.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER III — Creation",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 11
+    },
+    "part-01-004": {
+      "contentId": "part-01-004",
+      "summary": "The vital principle is discussed through distinctions between organic life, death, intelligence, and instinct.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER IV — The Vital Principle",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 7
+    },
+    "part-02-001": {
+      "contentId": "part-02-001",
+      "summary": "The doctrine describes spirits, their supposed forms and orders, moral development, and the language of angels and demons.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER I — Spirits",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 18
+    },
+    "part-02-002": {
+      "contentId": "part-02-002",
+      "summary": "Incarnation is presented as a setting for spiritual growth, followed by questions about the soul and materialism.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER II — The Incarnation of Spirits",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 11
+    },
+    "part-02-003": {
+      "contentId": "part-02-003",
+      "summary": "The questions describe the soul’s individuality, separation from the body, and a supposed period of confusion after death.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER III — The Return from the Body to Spirit Life",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 10
+    },
+    "part-02-004": {
+      "contentId": "part-02-004",
+      "summary": "Reincarnation, lives on other worlds, childhood death, kinship, and innate ideas are considered within Spiritist teaching.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER IV — The Plurality of Existences",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 17
+    },
+    "part-02-005": {
+      "contentId": "part-02-005",
+      "summary": "A philosophical argument weighs multiple lives against a single lifetime as explanations of difference, justice, and growth.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER V – Why Many Lives Make Sense",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 9
+    },
+    "part-02-006": {
+      "contentId": "part-02-006",
+      "summary": "An extended discussion imagines spirit life, perception, chosen trials, relationships, memories, and remembrance of the dead.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER VI — Spirit Life",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 31
+    },
+    "part-02-007": {
+      "contentId": "part-02-007",
+      "summary": "The return to embodiment is explored through conception, childhood, faculties, relationships, and forgetting past lives. These are historical religious interpretations rather than clinical or reproductive guidance.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter VII — The Return to Corporeal Life",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 34
+    },
+    "part-02-008": {
+      "contentId": "part-02-008",
+      "summary": "Sleep, dreams, apparent death, somnambulism, and second sight are interpreted through the doctrine’s account of the soul.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter VIII — The Emancipation of the Soul",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 16
+    },
+    "part-02-009": {
+      "contentId": "part-02-009",
+      "summary": "Questions consider supposed spiritual influence, guardians, omens, possession, and occult claims, emphasizing discernment within the tradition.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter IX — The Intervention of Spirits in the Corporeal World",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 16
+    },
+    "part-02-010": {
+      "contentId": "part-02-010",
+      "summary": "Spirits are depicted as participating in service and the wider harmony of creation, rather than remaining idle after death.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter X — Occupations and Missions of Spirits",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 8
+    },
+    "part-02-011": {
+      "contentId": "part-02-011",
+      "summary": "Plants, animals, and human beings are compared through questions about intelligence, development, and transmigration.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter XI — The Three Kingdoms",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 8
+    },
+    "part-03-001": {
+      "contentId": "part-03-001",
+      "summary": "Natural law is presented as divine moral guidance, with questions about conscience, good and evil, and the divisions of law.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter I — Divine or Natural Law",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 9
+    },
+    "part-03-002": {
+      "contentId": "part-03-002",
+      "summary": "Worship is examined through inward intention, outward forms, prayer, contemplation, polytheism, and sacrifice.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter II — The Law of Worship",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 13
+    },
+    "part-03-003": {
+      "contentId": "part-03-003",
+      "summary": "Labor is considered a natural responsibility, balanced by limits, care for others, and the need for rest.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter III — The Law of Labor",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 5
+    },
+    "part-03-004": {
+      "contentId": "part-03-004",
+      "summary": "The text considers reproduction, population, marriage, celibacy, and historical ideas of human development as religious teachings.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter IV — The Law of Reproduction",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 5
+    },
+    "part-03-005": {
+      "contentId": "part-03-005",
+      "summary": "Self-preservation and enjoyment are weighed against excess, deprivation, and the difference between needs and luxuries.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter V — The Law of Preservation",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 8
+    },
+    "part-03-006": {
+      "contentId": "part-03-006",
+      "summary": "Necessary change is distinguished from destructive abuse through questions about calamity, war, cruelty, and capital punishment.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter VI — The Law of Destruction",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 12
+    },
+    "part-03-007": {
+      "contentId": "part-03-007",
+      "summary": "Social life, solitude, and family ties are explored as settings for human responsibility and mutual growth.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter VII — The Law of Society",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 4
+    },
+    "part-03-008": {
+      "contentId": "part-03-008",
+      "summary": "Progress is examined through civilization, law, education, and the author’s hopes for Spiritism’s influence on society.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter VIII — The Law of Progress",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 7
+    },
+    "part-03-009": {
+      "contentId": "part-03-009",
+      "summary": "Equal standing before God is considered alongside differences of aptitude, wealth, social position, and rights between women and men.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter IX — The Law of Equality",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 9
+    },
+    "part-03-010": {
+      "contentId": "part-03-010",
+      "summary": "Freedom is explored through slavery, conscience, choice, fatalism, and the limits of predicting future events.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter X — The Law of Freedom",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 8
+    },
+    "part-03-011": {
+      "contentId": "part-03-011",
+      "summary": "Justice is related to natural rights, ownership, love for neighbors, charity, and the responsibilities of family relationships.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter XI — The Law of Justice, Love and Charity",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 9
+    },
+    "part-03-012": {
+      "contentId": "part-03-012",
+      "summary": "Virtue, passion, selfishness, and self-knowledge become tests of moral growth expressed through ordinary conduct.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter XII — Moral Perfection",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 15
+    },
+    "part-04-001": {
+      "contentId": "part-04-001",
+      "summary": "Grief, disappointment, difficult relationships, and fear of death are considered within the tradition’s account of earthly trials. Historical religious discussion of suicide is preserved, not presented as clinical advice.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Chapter I — Earthly Joys and Sorrows",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 18
+    },
+    "part-04-002": {
+      "contentId": "part-04-002",
+      "summary": "The questions explore future life, repentance, repair, punishment, and images of heaven and hell within Spiritist teaching.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "CHAPTER II — Future Joys and Sorrows",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 14
+    },
+    "part-04-003": {
+      "contentId": "part-04-003",
+      "summary": "The conclusion returns to inquiry, moral transformation, objections, differences among followers, and the hope of unity through charity.",
+      "themes": [
+        "spiritual-growth",
+        "uncertainty"
+      ],
+      "keywords": [
+        "Conclusion",
+        "Allan Kardec",
+        "Spiritism"
+      ],
+      "readingMinutes": 17
+    }
+  }
+}

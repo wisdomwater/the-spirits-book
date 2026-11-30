@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "the-spirits-book",
+  "workType": "adaptation",
+  "title": "The Spirits’ Book",
+  "subtitle": "A Modern Retelling of Allan Kardec’s Classic Work",
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "Allan Kardec"
+  ],
+  "sourceWorks": [
+    {
+      "title": "The Spirits’ Book",
+      "authors": [
+        "Allan Kardec"
+      ],
+      "edition": "Anna Blackwell, English translator. Boston: Colby and Rich, 1875.",
+      "provenance": "Research-selected public-domain historical reference: https://archive.org/download/spiritualistphil01kard/spiritualistphil01kard.pdf. Library of Congress scan and catalog: https://www.loc.gov/item/03019928/; archive record: https://archive.org/details/spiritualistphil01kard. This historical translation is not a confirmed sole source for the manuscript. The manuscript includes a later translators’ preface and a modernized Blackwell preface matching the Kimble/Saiz edition recorded separately. Availability of this historical edition does not clear the modern translation or adaptation."
+    },
+    {
+      "title": "The Spirits’ Book",
+      "authors": [
+        "Allan Kardec"
+      ],
+      "edition": "Darrel W. Kimble with Marcia M. Saiz, English translators. International Spiritist Council, third edition, October 2011; copyright notice 2006.",
+      "provenance": "Identified textual comparison: https://spiritist.us/wp-content/uploads/2023/02/1-The-Spirits-Book.pdf. Its third-edition translators’ preface matches the manuscript’s prefaces/1-translators-preface.md, including its discussion of gender-neutral language, other Codification volumes, and Darrel Kimble’s Rio de Janeiro 2010 signature. It also explicitly describes updating Anna Blackwell’s preface into modern English, as does prefaces/2-anna-blackwell-preface.md. The PDF carries an International Spiritist Council copyright notice and all-rights-reserved statement. Free download is not evidence of public-domain status. This establishes modern-edition lineage for the included prefatory material, not a complete attribution audit of every rewritten chapter. The exact PDF originally used remains unconfirmed; translation and adaptation rights remain unresolved."
+    }
+  ],
+  "summary": "A modernized question-and-answer exploration of Allan Kardec’s Spiritist philosophy: God, the soul, reincarnation, moral responsibility, and life beyond death. The editor invites curiosity and discernment rather than certainty about the unseen.",
+  "description": "Michael Collins re-expresses Allan Kardec’s The Spirits’ Book in accessible contemporary prose while retaining its questions, responses, and philosophical discussions. A personal preface and three historical or translation-related prefaces lead into seventeen introductory sections, Prolegomena, and four parts addressing first causes, spirits, moral laws, and hopes and consolations. The book considers incarnation, prayer, freedom, justice, charity, grief, and the destiny of the soul. Its accounts of spirits and the afterlife are presented as teachings within Spiritism, not established scientific findings. The editor welcomes openness and skepticism together. The included prefatory material shows a later Kimble/Saiz translation lineage, distinct from the public-domain Blackwell reference; this is a modern adaptation, not a new critical translation.",
+  "keywords": [
+    "Allan Kardec",
+    "Spiritism",
+    "questions and answers",
+    "reincarnation",
+    "life after death",
+    "moral responsibility",
+    "spiritual inquiry"
+  ],
+  "themes": [
+    "spiritual-growth",
+    "uncertainty",
+    "compassion",
+    "freedom",
+    "hope",
+    "community",
+    "prayer"
+  ],
+  "traditions": [
+    "Spiritism",
+    "Spiritualist philosophy"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "unverified",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-spirits-book",
+    "amazon": "https://www.amazon.com/dp/B0GF7WZCQK"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}
